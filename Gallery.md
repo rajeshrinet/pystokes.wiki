@@ -93,10 +93,3 @@ Reference: [R Singh, R Adhikari, Journal of Physics Communications 2, 025025 (20
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/4_volvox_wall.gif)
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/4_volvox_int.gif)
-
-<br/><br/>
-
-### Fluid flow in a channel
-
-![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/walls_confinement.gif)
-
