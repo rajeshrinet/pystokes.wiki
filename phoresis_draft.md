@@ -4,7 +4,11 @@
 The PyStokes library allows to study the transport of active colloidal particles in a [Stokesian fluid](https://en.wikipedia.org/wiki/Stokes_flow). Colloidal particles are of size between few nanometers to several microns, and thus, the fluid flow is given by the Stokes equation. Active particles are distinguished by their ability to produce flow, and thus motion, in the absence of external forces or torques on them. Examples of active particles include auto-phoretic synthetic colloids [1], and microorganisms [2]. In what follows we use colloidal and particles interchangeably. 
 
 The auto-phoretic particles self-propel due to a non-equilibrium process, such as chemical reactions on their surface. In this case, the phoretic field is the chemical concentration. In general, to quote JL Anderson [3],
-> Phoretic transport is defined as the movement of colloidal particles by a field that interacts with surface of each particles
+
+> Phoretic transport is defined as the movement of colloidal particles by
+a field that interacts with the surface of each particle
+
+Examples of phoresis (phoretic field) are electrophoresis (electric field), diffusiophoresis (concentration of chemical field), thermophoresis (temperature field) etc. We now describe electrophoresis in detail. 
 
 ## Electrophoretic motion of colloidal particles
 
