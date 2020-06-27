@@ -1,5 +1,5 @@
 ## Periodic orbits of active particles
-Reference: [A Bolitho, R Singh, R Adhikari, Physical Review Letters 124 (8), 088003](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.088003)
+Reference: [A Bolitho, R Singh, R Adhikari, Physical Review Letters 124 (8), 088003 (2020)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.088003)
 
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/2_volvox.gif)
