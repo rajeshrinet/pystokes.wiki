@@ -14,12 +14,18 @@ Reference: [S Thutupalli, D Geyer, R Singh, R Adhikari, H Stone Proceedings of t
 ### Plane surface
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/FIPS_wall.gif)
+
+<br/><br/>
+
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/FIPS_interface.gif)
 
 
 ### Hele-Shaw cell
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/FIPS_HeleShaw_2b.gif)
+
+<br/><br/>
+
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/FIPS_HeleShaw_8b.gif)
 
 <br/><br/><br/><br/>
@@ -30,10 +36,13 @@ Reference: [R Singh, R Adhikari, Physical Review Letters 117, 228002 (2016)](htt
 ### Kinetics of crystallizatiom
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/crystallization_kinetics.gif)
 
+<br/><br/>
 
 ### Attractive monopolar flow of active particles near a plane surface
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/crystallization_flow.gif)
+
+<br/><br/>
 
 ### Self-assembly of hexagonal cluster of active particles
 
@@ -61,27 +70,31 @@ Reference:[R Singh, R Adhikari, ME Cates, The Journal of Chemical Physics 151, 0
 
 ### Non-equilibrium convective rolls of confined active particles
 
-
 Reference: [R Singh, S Ghose, R Adhikari, Journal of Statistical Mechanics: Theory and Experiment 2015 (6), P06017 (2015)](https://iopscience.iop.org/article/10.1088/1742-5468/2015/06/P06017/meta)
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/harmonic_trap.gif)
 
+<br/><br/>
 
 ### Dynamics in an optical lattice
 Reference: [R Singh, R Adhikari, Journal of Physics Communications 2, 025025 (2018)](https://iopscience.iop.org/article/10.1088/2399-6528/aaab0d/meta)
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/3x3.gif)
 
+<br/><br/>
+
 ###  Dynamics of 1024 contractile and extensile active colloids in a spherical confinement 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/contractile_sphConfine.gif)
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/extensile_sphConfine.gif)
 
+<br/><br/>
 
 ### Volvoxes near a plane surface
 
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/4_volvox_wall.gif)
 ![Imagel](https://raw.githubusercontent.com/rajeshrinet/pystokes-examples/master/gallery/4_volvox_int.gif)
 
+<br/><br/>
 
 ### Fluid flow in a channel
 
