@@ -62,7 +62,7 @@ fields in the bulk, and from there, compute derived quantities.
 
 The above steps have been elaborated in several 
 papers [@singh2015many; @singh2016crystallization; @singh2017fluctuation; @singh2018generalized; @singh2019competing] and we do not repeat them in detail here. Briefly, the expansion coefficients of the slip can be either specified or obtained as a solution of Laplace equation. Once the coefficients are determined, the following equation are solved numerically to obtain velocity and angular velocity of the $i$-th particle
-\begin{align}
+\begin{align*}
 {\mathbf{V}}_{i}&=
 \boldsymbol{\mu}_{ij}^{TT}\cdot{\mathbf{F}_{j}^{P}}+ 
 \boldsymbol{\mu}_{ij}^{TR}\cdot{\mathbf{T}_{j}^{P}} + 
@@ -73,7 +73,7 @@ papers [@singh2015many; @singh2016crystallization; @singh2017fluctuation; @singh
 \boldsymbol{\mu}_{ij}^{RR}\cdot\mathbf{T}_{j}^{P}}_{\text{Passive}}+
 \sum_{l\sigma=1s}^{\infty}\underbrace{
 \boldsymbol{\pi}_{ij}^{(R,\,l\sigma)}\cdot\mathbf{{\mathbf{V}}}_{j}^{(l\sigma)}}_{\text{Active}},\qquad \boldsymbol{\pi}_{ij}^{(\alpha, l\sigma)}:\text{ propulsion tensors}.
-\end{align}
+\end{align*}
 In the above, $\alpha,\beta=(T,R)$, repeated particle indices $j$ is summed, and
 \begin{equation*}
 \mathbf{F}_{i}^{P}:\text{body force},\quad \mathbf{T}_{i}^{P}:\text{body torque},\quad \mathbf{V}_{i}^{(l\sigma)}: l\sigma\text{-th expansion coefficients of active slip}.
@@ -91,22 +91,16 @@ any geometry-boundary condition combination for which the Green's functions of t
 
 The PyStokes library can be instantiated in the following way to 
 
-* compute fluid flow of active particles at an arbitray set of grid points 
-```python
-Flow = pystokes.unbounded.Flow(radius=1, particles=1, viscosity=1, 
-        gridpoints=4096) 
-```
-
-* rigid body motion of hydrodynamically interacting particles
-```python
-Rbm = pystokes.unbounded.Rbm(radius=1, particles=1024, viscosity=1) 
-```
-
-
-* obtain phoretic field of active particles at an arbitray set of grid points
+* obtain phoretic field of active particles at an arbitrary set of grid points
 ```python
 phoreticField = pystokes.phoreticUnbounded.Field(radius=1, particles=1, 
                 phoreticConstant=1, gridpoints=4096)
+```
+
+* compute fluid flow of active particles at an arbitrary set of grid points 
+```python
+Flow = pystokes.unbounded.Flow(radius=1, particles=1, viscosity=1, 
+        gridpoints=4096) 
 ```
 
 * phoretic field at surface of active particles
@@ -115,9 +109,13 @@ phoresis = pystokes.phoreticUnbounded.Phoresis(radius=1, particles=1024,
             phoreticConstant=1)
 ```
 
-* `pystokes.forceFields` contains implementation of force fields commonly used in colloidal systems for completeness. 
+* rigid body motion of hydrodynamically interacting particles
+```python
+Rbm = pystokes.unbounded.Rbm(radius=1, particles=1024, viscosity=1) 
+```
 
-The above instantiation can then be used to compute `Flow` and `Rbm` due to body forces, body torques, and each irreducible mode of the surface slip in various geometries of Stokes flow, by replacing `unbounded` with `wallBounded`, `interface`, `periodic`, etc. The arXiv preprint [@singh2019Hydrodynamic] of this article contains more detailed documentation and examples.
+
+The above instantiation can then be used to compute `Flow` and `Rbm` due to body forces, body torques, and each irreducible mode of the surface slip in various geometries of Stokes flow, by replacing `unbounded` with `wallBounded`, `interface`, `periodic`, etc. `pystokes.forceFields` contains implementation of force fields commonly used in colloidal systems for completeness. The arXiv preprint [@singh2019Hydrodynamic] of this article contains more detailed documentation and examples.
   
 
 # Acknowledgements
