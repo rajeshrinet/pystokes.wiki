@@ -15,10 +15,11 @@ Hydrodynamic and phoretic interactions between active particles in a viscous flu
 
 The slip velocity and the phoretic flux are related by a linear constitutive law that can be derived from a detailed analysis of the boundary layer physics (Anderson, 1989). The Stokes and Laplace equations are coupled by this linear constitutive law only at the particle boundaries. The linearity of the governing equations and the coupling boundary conditions allows for a formally exact solution of the problem of determining the force per unit area on the particle surfaces. This formally exact solution can be approximated to any desired degree of accuracy by a truncated series expansion in a complete basis of functions on the particle boundaries. This, in turn, leads to an efficient and accurate numerical method for computing hydrodynamic and phoretic interactions between active particles.
 
+<br/><br/>
 
 ## Research applications of PyStokes
 
-This gallery contains a selected list of research application of PyStokes. 
+In what follows, we present we present a selected list of research applications of PyStokes. 
 
 
 ### Controlled optofluidic crystallization of colloids tethered at interfaces
@@ -26,11 +27,12 @@ Reference: [A Caciagli, R Singh, D Joshi, R Adhikari, and E Eiser,
  Physical Review Letters 125 (6), 068001 (2020)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.125.068001)
   
  <img src="https://raw.githubusercontent.com/rajeshrinet/pystokes-misc/master/gallery/optofluidic.jpeg" alt="drawing" width="500"/>
-
-
  
  The interplay between laser light, trapped particles, and fluid flow can produce counterintuitive effects in optical tweezing. Here we uncover an attractive, long-ranged, non-equilibrium force field centered on an optically trapped particle near a water-oil interface, produced by local heating and mediated by global fluid flow. This causes surrounding untrapped colloids, tethered to the interface but allowed to diffusely freely along it, to crystallize around the force center. In this configuration, the non-equilibrium force is the gradient of a potential, of strength proportional to the local heating, which, surprisingly, allows for an effective equilibrium description. Our results open unexplored routes to optofluidic manipulation and assembly of colloidal particles.
-<br/><br/><br/>
+
+See synopsis: [**Small Spheres Freeze When Hot**](https://physics.aps.org/articles/v13/s102)
+
+<br/><br/>
 
 
 ### Periodic orbits of active particles
@@ -58,8 +60,8 @@ intended domain of energy-conserving systems to time-irreversible, dissipative,
 active systems. 
 
 
+<br/><br/>
 
-<br/><br/><br/>
 
 ### Crystallization at a plane no-slip surface
 Reference: [R Singh, R Adhikari, Physical Review Letters 117, 228002 (2016)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.228002)
@@ -86,7 +88,7 @@ principle is available to rationalize crystallization. Here, we identify a new n
 
 ![Image](https://raw.githubusercontent.com/rajeshrinet/pystokes-misc/master/gallery/crystallization_crystallites.gif)
 
-<br/><br/><br/>
+<br/><br/>
 
 
 
@@ -113,7 +115,7 @@ Active colloids - microorganisms, synthetic microswimmers, and self-propelling d
 ![Image](https://raw.githubusercontent.com/rajeshrinet/pystokes-misc/master/gallery/FIPS_HeleShaw_8b.gif)
 
 
-<br/><br/><br/>
+<br/><br/>
 
 
 ### Autophoretic arrest of flow-induced phase separation 
@@ -123,7 +125,7 @@ Recent experiments have reported the arrest of phase separation in a suspension 
 
 ![Image](https://raw.githubusercontent.com/rajeshrinet/pystokes-misc/master/gallery/arrested-clusters.gif)
 
-<br/><br/><br/>
+<br/><br/>
 
 
 ### Active particles in external potentials 
@@ -151,8 +153,7 @@ In this examples we consider apolar particles confined in a sphere. We show that
 ![Image](https://raw.githubusercontent.com/rajeshrinet/pystokes-misc/master/gallery/contractile_sphConfine.gif)
 ![Image](https://raw.githubusercontent.com/rajeshrinet/pystokes-misc/master/gallery/extensile_sphConfine.gif)
 
-<br/><br/><br/>
-
+<br/><br/>
 
 ### Electrohydrodynamic flows: self-assembly of nanoparticles
 Reference: [D Sarkar, R Singh, A Som, CK Manju, M Ganayee, R Adhikari, T Pradeep, The Journal of Physical Chemistry C 122, 17777 (2018)](https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.8b04169)
