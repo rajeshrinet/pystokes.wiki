@@ -10,6 +10,7 @@
 
 * [Generalized Stokes laws for active colloids and their applications](https://iopscience.iop.org/article/10.1088/2399-6528/aaab0d), R Singh and R Adhikari, **Journal of Physics Communications**, 2, 025025 (2018)
 
+* [Electrohydrodynamic Assembly of Ambient Ion-Derived Nanoparticles to Nanosheets at Liquid Surfaces](https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.8b04169), D Sarkar, R Singh, A Som, CK Manju, M Ganayee, R Adhikari, T Pradeep, The Journal of Physical Chemistry C 122, 17777 (2018)
 
 * [Flow-induced phase separation of active particles is controlled by boundary conditions](https://www.pnas.org/content/115/21/5403), S Thutupalli, D Geyer, R Singh, R Adhikari, and HA Stone, **Proceedings of the National Academy of Sciences**, 115, 5403 (2018)  
 
