@@ -1,7 +1,7 @@
 ## Configure git
 
 ### Add your name
-*  git config --global user.name "your_username"
+*  `git config --global user.name "your_username"`
 
 ### Add your email
 * `git config --global user.email "your_email_address@example.com"`
