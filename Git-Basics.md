@@ -14,7 +14,7 @@
 ## Clone a repo to your computer and add a file
 
 * `git clone git@github.com:rajeshrinet/pystokes.git`
-* `git add LICENSE`
+* `git add FILENAME`
 * `git commit -m 'Initial commit'`
 * `git push`
 
