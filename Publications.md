@@ -1,4 +1,9 @@
-## List of publications using PyStokes
+## List of publications using PyStokes 
+
+* [Emergent programmable behavior and chaos in dynamically driven active filaments
+](https://doi.org/10.1073/pnas.2304981120), Deepak Krishnamurthy, and Manu Prakash, **Proceedings of the National Academy of Sciences**, 120, 28, 2023
+
+* [Hydrodynamics of active particles confined in a periodically tapered channel](https://doi.org/10.1063/5.0021661), A. Dhar, P. S. Burada, G. P. Raja Sekhar , **Physics of Fluids** 32, 102005 (2020)
 
 * [PyStokes: phoresis and Stokesian hydrodynamics in Python](https://doi.org/10.21105/joss.02318), R Singh and R Adhikari, **Journal of Open Source Software**, 5(50), 2318, (2020). *(Please cite this paper if you use PyStokes in your research)*.
 
