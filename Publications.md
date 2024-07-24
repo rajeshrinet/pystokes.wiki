@@ -1,5 +1,8 @@
 ## List of publications using PyStokes 
 
+* [Colloquium: Magnetotactic bacteria: From flagellar motor to collective effects](https://doi.org/10.1103/RevModPhys.96.021001), M. Marmol, E. Gachon, and D. Faivre Rev. Mod. Phys. 96, 021001, 2024 
+
+
 * [Emergent programmable behavior and chaos in dynamically driven active filaments
 ](https://doi.org/10.1073/pnas.2304981120), Deepak Krishnamurthy, and Manu Prakash, **Proceedings of the National Academy of Sciences**, 120, 28, 2023
 
